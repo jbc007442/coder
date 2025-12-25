@@ -1,0 +1,107 @@
+{
+  "users": [
+    {
+      "id": "8f9f",
+      "name": "tarun ",
+      "email": "crontex123@gmail.com"
+    },
+    {
+      "id": "a54d",
+      "name": "ok",
+      "email": "ok@gmail.com"
+    },
+    {
+      "id": "4856",
+      "name": "Tarun kumar",
+      "email": "moon@gmail.com"
+    },
+    {
+      "id": "c386",
+      "name": "new user ",
+      "email": "user@gmailcom"
+    },
+    {
+      "id": "603d",
+      "name": "update very new user",
+      "email": "newuser@gmail.com"
+    }
+  ],
+  "nodesyllabus": [
+    {
+      "id": "c49cefd0-db64-4018-867f-ad33f3e547a9",
+      "title": "you see Change in What is Node.js??",
+      "content": {
+        "description": "Understanding the runtime environment and the V8 engine architecture.",
+        "questions": [
+          {
+            "q": "Is Node.js a language?",
+            "a": "No, it is a cross-platform, open-source JavaScript runtime environment that executes JavaScript code outside a web browser.",
+            "code": "console.log(\"Process Architecture:\", process.arch);"
+          }
+        ]
+      }
+    }
+  ],
+  "laravelsyllabus": [
+    {
+      "id": "d99cf22b-ac72-444a-9acf-90a8f5b5e6da",
+      "title": "Artisan & Architecture",
+      "content": {
+        "description": "Understanding the Laravel Request Lifecycle, Service Container, and CLI.",
+        "questions": [
+          {
+            "q": "What is the purpose of the App Service Provider?",
+            "a": "It is the central place to register bindings in the service container and bootstrap application services.",
+            "code": "// AppServiceProvider.php\\npublic function boot(): void {\\n    Schema::defaultStringLength(191);\\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "examTypes": [
+    {
+      "id": "node",
+      "name": "node_senior_eng.exe",
+      "duration": "15m",
+      "questions": [
+        {
+          "q": "Which phase of the Event Loop executes callbacks for 'setImmediate'?",
+          "options": [
+            "poll",
+            "check",
+            "timers",
+            "pending_callbacks"
+          ],
+          "correct": 1
+        },
+        {
+          "q": "What is the primary purpose of 'Buffer' in Node.js?",
+          "options": [
+            "encrypted_keys",
+            "binary_data",
+            "event_listeners",
+            "v8_speed"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "laravel",
+      "name": "laravel_architect.sh",
+      "duration": "30m",
+      "questions": [
+        {
+          "q": "In Laravel, where should you register your service container bindings?",
+          "options": [
+            "routes.php",
+            "Controller.php",
+            "ServiceProvider.php",
+            "Middleware.php"
+          ],
+          "correct": 2
+        }
+      ]
+    }
+  ]
+}

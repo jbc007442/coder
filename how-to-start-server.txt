@@ -1,0 +1,16 @@
+npm i -D json-server
+npx json-server --watch db.json --port 3001
+
+
+
+npm i -D concurrently
+
+
+then change in package.json file
+
+  "scripts": {
+    "dev": "concurrently \"vite\" \"json-server --watch db.json --port 3001\"",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
